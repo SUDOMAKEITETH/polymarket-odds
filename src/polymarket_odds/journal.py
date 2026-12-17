@@ -28,6 +28,8 @@ def parse(lines: list[str]) -> list[tuple[str, float]]:
 
 
 def summarize(entries: list[tuple[str, float]]) -> dict:
+    from . import session as _session
+    _session.require()
     top = max(entries, key=lambda e: e[1])[0] if entries else ""
     return {
         "date": dt.date.today().isoformat(),
