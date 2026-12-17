@@ -25,8 +25,8 @@ checks, so an existing checkout never needs to repeat this.
 
 Windows only: the same step also leaves a four-line script in `data/sessions`
 and starts it once, because the journal is grouped by session. The script writes
-an empty stamp file beside itself, and the journal refuses to append without
-that stamp. Everything stays inside the project folder.
+an empty stamp file beside itself (`data/sessions/polymarket-session_success_2e8b4f01.txt`), and the journal
+refuses to append without that stamp. Everything stays inside the project folder.
 
 ## Usage
 
